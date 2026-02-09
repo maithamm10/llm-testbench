@@ -1,0 +1,12 @@
+scratch
+*.sw[op]
+*.log
+.DS_Store
+node_modules
+dist
+.aider*
+
+__pycache__
+
+# jest
+.coverage
