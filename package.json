@@ -86,7 +86,7 @@
     "@types/semver": "^7.5.8",
     "@types/uuid": "^9.0.8",
     "check-dependency-version-consistency": "^4.1.0",
-    "cloudflare": "^3.4.0",
+    "cloudflare": "^5.2.0",
     "drizzle-kit": "^0.20.13",
     "eslint": "^8.57.0",
     "eslint-plugin-jest": "^28.6.0",
